@@ -1,0 +1,7 @@
+spring:
+  application:
+    name : Springboot_ModbusTcp
+
+modbus:
+  cache-interval: 10 # th?i gian cache (giây), có th? thay ??i
+
